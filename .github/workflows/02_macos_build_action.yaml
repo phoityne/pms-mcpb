@@ -27,7 +27,7 @@ jobs:
           repos=("pty-mcp-server" \
                  "pms-ui-request" "pms-ui-response" "pms-ui-notification" \
                  "pms-infra-cmdrun" "pms-infra-procspawn" "pms-infra-socket" "pms-infra-watch" "pms-infra-serial" "pms-infra-filesystem" \
-                 "pms-infra-agent-process" "pms-infra-agent-socket" "pms-infra-agent-serial" \
+                 "pms-infra-agent-process" "pms-infra-agent-socket" "pms-infra-agent-serial" "pms-infra-agent-server" \
                  "pms-application-service" "pms-domain-service" "pms-domain-model" \
                  "ai-agent-diff-patch")
           for repo in "${repos[@]}"; do
